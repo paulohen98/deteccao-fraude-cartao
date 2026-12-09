@@ -1,0 +1,9 @@
+# O dataset (~150 MB) passa do limite do GitHub e é lido pelo link no notebook
+creditcard.csv
+*.csv
+!resultados.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
